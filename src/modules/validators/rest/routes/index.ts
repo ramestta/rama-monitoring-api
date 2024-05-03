@@ -1,11 +1,13 @@
 import express from "express"
-import { getValidatorById, getAllValidator } from "../controllers"
-import { validatorRestMiddleware } from "../../../../middlewares/authMiddleware"
+import { getValidatorById, getAllValidator, getTotalValidators, getSignerAddress } from "../controllers"
+// import { validatorRestMiddleware } from "../../../../middlewares/authMiddleware"
 
 const router = express.Router()
 
-router.get("/one", getValidatorById)
-router.get("/all", validatorRestMiddleware, getAllValidator)
+router.get("/me", getValidatorById)
+router.get("/all", getAllValidator)
+router.get("/totalValidator", getTotalValidators)
+router.get("/signer-eth-balances", getSignerAddress)
 
 
 export default router

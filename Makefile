@@ -9,7 +9,7 @@ BINARY_NAME := dist
 .PHONY: dev
 dev: 
 	@echo "Running..."
-	@bun run dev
+	@yarn run dev
 
 .PHONY: prisma-migrate
 prisma-migrate: prisma-migrate
